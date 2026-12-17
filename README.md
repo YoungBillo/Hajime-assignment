@@ -1,0 +1,2 @@
+# Hajime-assignment
+Israel George 
